@@ -1,7 +1,7 @@
 // Single source of truth for site-wide values. Edit these freely.
 export const site = {
   name: "Marcin Michalik",
-  role: "Senior Software Developer · Full Stack",
+  role: "Senior Software Developer",
   tagline: "I build production web & mobile apps end to end.",
   description:
     "Marcin Michalik, senior full-stack developer in Oslo. Web, mobile and AI-assisted development. Experience, side projects and contact.",
@@ -41,36 +41,32 @@ export const skills: { group: string; items: string }[] = [
   {
     group: "Languages & Frameworks",
     items:
-      "JavaScript, TypeScript, React, React Native, Node.js/Express, GraphQL, REST, HTML, CSS (Tailwind/SASS), Python",
+      "TypeScript, JavaScript, Java, Python, React, React Native, HTML/CSS (Tailwind)",
   },
   {
     group: "Frontend",
     items:
-      "Micro-frontends, accessibility (WCAG), state management, WebSockets, Webpack / Vite / Bun",
+      "Micro-frontends, accessibility (WCAG), SASS, state management, WebSockets, Webpack / Vite / Bun",
   },
   {
     group: "Backend & Data",
     items:
-      "Node.js, GraphQL, REST APIs, PostgreSQL, MongoDB, data migration, C/C++ for microcontrollers",
+      "Spring Boot, Node.js/Express, REST, GraphQL, PostgreSQL, MongoDB, Maven, C/C++ (MCU)",
   },
   {
     group: "Cloud & DevOps",
     items:
-      "Docker, Google Cloud Platform (GCP), Git, CI/CD (GitHub / GitLab), monorepos, Unix/Linux",
+      "Docker, Kubernetes (Flux), GCP, Git, GitHub Actions / GitLab CI, monorepos, Linux",
   },
   {
     group: "AI-Assisted Development",
     items:
-      "Agentic coding (Claude Code, Copilot), agent skills & MCP, LLM APIs (Anthropic / OpenAI), prompt & context engineering, integrating AI features into products",
+      "Agentic coding workflows (Claude Code, GitHub Copilot), agent skills & MCP, LLM APIs (Anthropic / OpenAI), prompt & context engineering",
   },
   {
     group: "Testing & Methodology",
     items:
       "TDD, Jest / Mocha / Playwright, Agile / Scrum, Jira / Confluence / Monday",
-  },
-  {
-    group: "Other",
-    items: "QA & risk management for medical-device software, CMS management",
   },
 ];
 
@@ -123,7 +119,6 @@ export const languages: { name: string; level: string }[] = [
 export const interests: string[] = [
   "Sport (climbing, hiking, mountain cycling)",
   "DIY & maker projects (drones, home automation, brewing controllers, 3D printing)",
-  "Following tech & AI news",
   "Certificates: American Red Cross Lifeguard & CPR, Motorboat Helmsman License, Inshore Skipper (ISSA)",
 ];
 

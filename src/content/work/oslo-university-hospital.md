@@ -8,5 +8,4 @@ order: 10
 ---
 
 - Clean-room isolation of human islets for transplantation, and work on a
-  3D-printed biomimetic organ containing them, the foundation of a data-driven, evidence-based
-  problem-solving approach.
+  3D-printed biomimetic organ containing them.
