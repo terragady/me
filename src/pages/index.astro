@@ -1,6 +1,8 @@
 ---
+import { Image } from "astro:assets";
 import { getCollection, render } from "astro:content";
 
+import profilePhoto from "../assets/profile.jpeg";
 import SocialIcon from "../components/SocialIcon.astro";
 import TypingTagline from "../components/TypingTagline.astro";
 import {
@@ -32,18 +34,35 @@ const scholar =
     class="relative mx-auto flex min-h-[calc(100svh-4rem)] max-w-3xl flex-col justify-center px-6 pt-24 pb-16"
   >
     <div class="animate-rise">
-      <h1 class="text-4xl font-bold tracking-tight sm:text-6xl">{site.name}</h1>
-      <p class="mt-4 min-h-14 text-lg text-muted sm:min-h-0">
-        <TypingTagline
-          phrases={[
-            "Senior Software Developer",
-            "Full stack, web & mobile",
-            "Building with AI agents every day",
-            "Ex-scientist, PhD in protein evolution",
-            "Based in Oslo, Norway",
-          ]}
-        />
-      </p>
+      <div class="flex flex-col gap-5 sm:flex-row sm:items-center sm:gap-6">
+        <div class="h-20 w-20 shrink-0 overflow-hidden rounded-full border border-border bg-surface ring-1 ring-white/5 sm:h-24 sm:w-24">
+          <Image
+            src={profilePhoto}
+            alt={site.name}
+            width={192}
+            height={192}
+            loading="eager"
+            fetchpriority="high"
+            class="h-full w-full origin-[50%_18%] scale-[1.18] object-cover"
+          />
+        </div>
+        <div>
+          <h1 class="text-4xl font-bold tracking-tight sm:text-6xl">
+            {site.name}
+          </h1>
+          <p class="mt-2 min-h-14 text-lg text-muted sm:mt-3 sm:min-h-0">
+            <TypingTagline
+              phrases={[
+                "Senior Software Developer",
+                "Full stack, web & mobile",
+                "Building with AI agents every day",
+                "Ex-scientist, PhD in protein evolution",
+                "Based in Oslo, Norway",
+              ]}
+            />
+          </p>
+        </div>
+      </div>
 
       <p class="mt-8 max-w-2xl leading-relaxed text-fg/90">
         Senior full-stack developer who has been programming since childhood,
