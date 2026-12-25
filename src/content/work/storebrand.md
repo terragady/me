@@ -7,12 +7,14 @@ tags: ["React", "TypeScript", "Micro-frontends", "Accessibility", "Agile"]
 order: 60
 ---
 
-- Develop customer-facing retail banking applications and the logged-in customer
-  portal using React, TypeScript and micro-frontends.
-- Lead development of internal bank advisor dashboards and work across
-  Java/Spring Boot REST APIs powering banking and loan services.
-- Contribute to shared front-end platform tooling, reusable GitHub Actions CI/CD
-  workflows and Kubernetes/Flux GitOps deployments to speed up builds and
-  releases across teams.
-- Build accessible, well-tested UI components and apply AI-assisted engineering
-  workflows while maintaining high code quality in an Agile/Scrum setup.
+- Develop accessible, well-tested customer-facing retail banking applications
+  and the logged-in customer portal using React, TypeScript and micro-frontends.
+- Lead development of internal bank advisor dashboards for loan and customer
+  workflows, working across React front-ends and Java/Spring Boot REST APIs.
+- Contribute to shared front-end platform tooling, reusable parallel GitHub
+  Actions CI/CD workflows and Kubernetes/Flux GitOps deployments to speed up
+  builds, tests and releases across teams.
+- Build and apply AI-assisted engineering workflows (custom agent skills, hooks,
+  CLI tools, MCP server integrations for Figma, Jira and Chrome DevTools, and
+  multi-agent orchestration) while maintaining high code quality in an
+  Agile/Scrum setup.

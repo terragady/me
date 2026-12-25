@@ -61,12 +61,11 @@ export const skills: { group: string; items: string }[] = [
   {
     group: "AI-Assisted Development",
     items:
-      "Agentic coding workflows (Claude Code, GitHub Copilot), agent skills & MCP, LLM APIs (Anthropic / OpenAI), prompt & context engineering",
+      "Agentic coding workflows (Claude Code, GitHub Copilot, multi-agent orchestration), custom MCP servers, CLI tools, skills & hooks, LLM APIs & platforms (Vertex AI, Anthropic, Gemini), prompt & context engineering",
   },
   {
     group: "Testing & Methodology",
-    items:
-      "TDD, Jest / Mocha / Playwright, Agile / Scrum, Jira / Confluence / Monday",
+    items: "TDD, Jest / Mocha / Playwright, Agile / Scrum, Jira / Confluence",
   },
 ];
 
@@ -147,11 +146,11 @@ export const projects: {
     tags: ["TypeScript", "React", "Vite", "Socket.IO", "Monorepo"],
   },
   {
-    name: "Claude Code configuration",
+    name: "Claude Code & Copilot configuration",
     description:
-      "My personal Claude Code setup: agent skills, slash commands and stack-agnostic verification scripts.",
+      "Portable setup for Claude Code and GitHub Copilot CLI: custom agent skills, specialised subagents, safety hooks, and shared cross-tool memory.",
     href: "https://github.com/terragady/claude_config",
-    tags: ["Claude Code", "Agent skills", "Shell"],
+    tags: ["Claude Code", "GitHub Copilot", "Agent skills", "Hooks", "Shell"],
   },
   {
     name: "MQTT LED matrix clock",
